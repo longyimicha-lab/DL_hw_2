@@ -1,0 +1,25 @@
+# Model weights
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Hugging Face cache
+.cache/
+hf_cache/
+
+# Secrets
+.env
+.env.*
+
+# Uploaded files
+uploads/
